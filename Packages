@@ -1,0 +1,376 @@
+Package: enigma2-plugin-extensions-ajpanel
+Version: v10.8.6
+Description: Enigma2 Tools
+Maintainer: AMAJamry - https://github.com/AMAJamry/AJPanel
+Architecture: all
+Priority: optional
+Section: base
+Homepage: https://github.com/AMAJamry/AJPanel
+Recommends: xz (>= 5), zip, p7zip, unrar, bzip2, ffmpeg, python-requests | python3-requests, python-imaging | python3-pillow, ar (>= 2) | enigma2-plugin-extensions-opkg-tools | binutils
+Filename: enigma2-plugin-extensions-ajpanel_v10.8.6_all_no_restart.ipk
+Size: 541646
+MD5Sum: c141d57c8c765f165489efa6f4a7ca61
+SHA256sum: 088a7f1eb7d7e6fbb85e936f39e516dfc32daac3e0396fef7cad7d2e5b924c0d
+
+Package: enigma2-plugin-extensions-dgradio
+Version: 0.2-r50
+Architecture: all
+Maintainer: DG Labs <dorinelu>
+Section: extra
+Priority: optional
+Provides: enigma2-plugin-extensions-dgradioro
+Replaces: enigma2-plugin-extensions-dgradioro
+Conflicts: enigma2-plugin-extensions-dgradioro
+Description: DG Radio - Internet Radio, the Winamp way. Multi-country stations, album art, live track info, and weather. OAWeather is optional for weather icons.
+Filename: enigma2-plugin-extensions-dgradio_0.2-r50_all.ipk
+Size: 642546
+MD5Sum: 3475a0a41255e26a84aff2b364a87e28
+SHA256sum: 747e4ca199e9161b136dccc76693dcef2b9e5d6f96329997acb2efd37244925b
+
+Package: enigma2-plugin-extensions-hasbahca
+Version: 2.3
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: lululla
+Description: HasBahCa by Lululla
+Source: /
+Homepage: linuxsat-support forum
+OE: 2.0 - 2.2 - 2.5 -2.6
+License: *
+Filename: enigma2-plugin-extensions-hasbahca_2.3_all.ipk
+Size: 9758706
+MD5Sum: 2dd28b2e881ea3d2237a210c210c7e07
+SHA256sum: e11ee6851795e12f5e8df0b0c974e3dd94951994e595c2a58e94823a26bd03f7
+
+Package: enigma2-plugin-extensions-oaweather
+Version: 2.4-git157+eec00e60+eec00e6b9d-r0
+Description: OAWeather Converter and Renderer to display Weather in Skin.
+ OAWeather Converter and Renderer to display Weather in Skin..
+Section: extra
+Priority: optional
+Maintainer: jbleyel
+License: GPL-3.0-only
+Architecture: aarch64
+OE: enigma2-plugin-extensions-oaweather
+Homepage: https://www.openbh.net
+Depends: enigma2-tools-weatherinfo
+Source: enigma2-plugin-extensions-oaweather.bb
+Filename: enigma2-plugin-extensions-oaweather_2.4-git157+eec00e60+eec00e6b9d-r0_aarch64.ipk
+Size: 1312010
+MD5Sum: caf4fffe0b551a9c827549720fcec38f
+SHA256sum: e82f47fd1393e7c6cf0df45c3f95ba5ca76dccd5402c5306a45b70c8bb5a5f1a
+
+Package: enigma2-plugin-extensions-pluto
+Version: 1.0+git123+44da6540+44da654055-r0
+Description: enigma2-plugin-extensions-pluto version 1.0+git-r0
+ PlutoTV plugin for enigma2
+Section: base
+Priority: optional
+Maintainer: OpenBh
+License: GPL-2.0-only
+Architecture: all
+OE: enigma2-plugin-extensions-pluto
+Homepage: https://www.openbh.net
+Depends: python3-core, python3-requests
+Source: enigma2-plugin-extensions-pluto.bb
+Filename: enigma2-plugin-extensions-pluto_1.0+git123+44da6540+44da654055-r0_all.ipk
+Size: 168666
+MD5Sum: 6c6ace8888f5e7161725b98f894cc539
+SHA256sum: 0332bbeb14cc3c2f3305cc4ed201ab1c3ded7cc0dcacb204743bc0a936d7e7b5
+
+Package: enigma2-plugin-extensions-tivimatee2
+Version: 1.0.33-r142
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: opesboy
+Replaces: enigma2-plugin-extensions-tivimatee2-py27
+Recommends: python3-pillow, python3-sqlite3, python3-requests, python3-six, python3-beautifulsoup4
+Description: TiviMate E2 1.0.33-r142 - one package for Python 3 and Python 2.7 Enigma2 images
+Filename: enigma2-plugin-extensions-tivimatee2_1.0.33_all.ipk
+Size: 19377296
+MD5Sum: 95d9c5b021bf2e8607dc7d445cd188ff
+SHA256sum: 44964a764ddff739f4ed552cb8a0a82870eac6cdbb388af0c1281ed3f01ab062
+
+Package: enigma2-plugin-extensions-vavoo
+Version: 1.88
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: Lululla
+Description: Vavoo stream online
+Source: enigma2-plugin-extensions-vavoo
+Homepage: corvoboys.org
+OE: enigma2-plugin-extensions-vavoo
+License: gpl-3.0
+Filename: enigma2-plugin-extensions-vavoo_1.88_all.ipk
+Size: 10485078
+MD5Sum: 0b74dc8d8a8807816a5a13cb9560b62a
+SHA256sum: 0a796f9764dc765e8317f0f5f4ec45f09a978aa87e94f7d4cdb629d568409994
+
+Package: enigma2-plugin-extensions-weatherplugin
+Version: V1.0-git127+d3e4ac50+d3e4ac5904-r0
+Description: enigma2-plugin-extensions-weatherplugin version git-r0
+ E2 Weather Plugin
+Section: base
+Priority: optional
+Maintainer: openATV
+License: GPL-2.0-or-later
+Architecture: aarch64
+OE: enigma2-plugin-extensions-weatherplugin
+Homepage: https://www.opena.tv
+Depends: python3-core, python3-twisted-web
+Source: enigma2-plugin-extensions-weatherplugin.bb
+Filename: enigma2-plugin-extensions-weatherplugin_V1.0-git127+d3e4ac50+d3e4ac5904-r0_aarch64.ipk
+Size: 75250
+MD5Sum: 6430ea4f0c62bd110f4158417f51d057
+SHA256sum: a9856b6fbfe71281d2d78415bc9bdda47794d58a95ceffc1e177b0534310143e
+
+Package: enigma2-plugin-extensions-xcplugin-forever
+Version: 2.2
+Section: extra
+Priority: optional
+Architecture: all
+Maintainer: Lululla <ekekaz@gmail.com>
+Description: plugin, for the free streaming.
+Source: none
+Homepage: *
+OE: OE2.0
+Filename: enigma2-plugin-extensions-xcplugin-forever_2.2_all.ipk
+Size: 1018470
+MD5Sum: f6f01c8b6960db11dffbaac5cf68a958
+SHA256sum: cfb27eaa95a9de3b25b0b64d1d4d43306cf6e3921cb7901b5dc90cceaf310954
+
+Package: enigma2-plugin-skins-aglare-fhd
+Version: 8.5
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-aglare-fhd
+Depends: enigma2-plugin-extensions-bitrate, enigma2-plugin-extensions-oaweather, enigma2-plugin-extensions-weatherplugin, enigma2-plugin-skincomponents-weathercomponent, enigma2-plugin-systemplugins-weathercomponenthandler, python3-beautifulsoup4, python3-json, python3-requests, gettext
+Source: enigma2-plugin-skins-aglare-fhd.bb
+Homepage: 
+OE: enigma2-plugin-skins-aglare-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-aglare-fhd_8.5_all.ipk
+Size: 11210184
+MD5Sum: 67f23166095bc9c1baf52145f73e28c8
+SHA256sum: cd4892173728f23a4a8d0bd34c610676b8e4e4c37fc30c6e7a80666a7afc6fcc
+
+Package: enigma2-plugin-skins-army-moodblue-hd
+Version: 1.0+git32+8716a820+8716a829af-r0
+Description: Modification is based on open-source skin from Army. It is adapted to work on OpenPLi, OpenViX, OpenATV images.
+ Modification is based on open-source skin from Army. It is adapted to
+ work on OpenPLi, OpenViX, OpenATV images..
+Section: base
+Priority: optional
+Maintainer: Taykun345/OldSkulRide from OpenPLi/ViX forums
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-skins-army-moodblue-hd
+Homepage: https://www.opena.tv
+Source: enigma2-plugin-skins-army-moodblue-hd.bb
+Filename: enigma2-plugin-skins-army-moodblue-hd_1.0+git32+8716a820+8716a829af-r0_all.ipk
+Size: 1970930
+MD5Sum: b462eef28b71dcc4fb49d32f97d68ebe
+SHA256sum: 4fb047b1959c4ea049073f33367b18ef57406f6635482a9b8ead9bfc713007a4
+
+Package: enigma2-plugin-skins-copper-fhd
+Version: 2.3
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-copper-fhd
+Source: enigma2-plugin-skins-copper-fhd.bb
+Depends: enigma2-plugin-extensions-oaweather
+Homepage: 
+OE: enigma2-plugin-skins-copper-fhd
+License: GPLv2+
+Filename: enigma2-plugin-skins-copper-fhd_2.3_all.ipk
+Size: 7195942
+MD5Sum: b1f70047ff10c4c52370735502755ac1
+SHA256sum: e37b8e62330a1bc8d9dea92d1b1d32440d238a3ed39df3256c36932dbf6edca7
+
+Package: enigma2-plugin-skins-e2-darkos
+Version: 1.1+git299+fcc60110+fcc6011ba7-r0
+Description: enigma2-plugin-skins-e2-darkos version 1.1+git-r0
+ E2-DarkOS is a modern graphic skin by DimitarCC
+Section: base
+Priority: optional
+Maintainer: DimitarCC
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugin-skins-e2-darkos
+Homepage: https://www.openbh.net
+Recommends: enigma2-boxlogos
+Source: enigma2-plugin-skins-e2-darkos.bb
+Filename: enigma2-plugin-skins-e2-darkos_1.1+git299+fcc60110+fcc6011ba7-r0_all.ipk
+Size: 3316326
+MD5Sum: 305d3ec9783aa6c7d9f8769d43c6735e
+SHA256sum: 191668dd3770b74233cb5c47c64478c7f81f7042cbbfd52d241e212d0fc6a6a9
+
+Package: enigma2-plugin-skins-mxslimlinenp
+Version: 3.0+git536+45633750+4563375c5c-r3
+Description: Enigma2 Skin MX_Slim-Line_NP
+ Enigma2 Skin MX_Slim-Line_NP.
+Section: base
+Priority: required
+Maintainer: OpenBh Team
+License: GPL-2.0-or-later
+Architecture: all
+OE: enigma2-plugin-skins-mxslimlinenp
+Homepage: https://www.openbh.net
+Source: enigma2-plugin-skins-mxslimlinenp.bb
+Filename: enigma2-plugin-skins-mxslimlinenp_3.0+git536+45633750+4563375c5c-r3_all.ipk
+Size: 2230548
+MD5Sum: 15662a39ac66107695f4649d83f64c8d
+SHA256sum: c39e8109b942308d8c3889f1644655482ce49043847dddc8671b4ceed2213397
+
+Package: enigma2-plugin-skins-pd1loi-hd-night
+Version: 2.6.1+git626+e2410ce0+e2410ce775-r0
+Description: enigma2-plugin-skins-pd1loi-hd-night version 2.6.1+git-r0
+ PD1LOI HD night
+Section: base
+Priority: optional
+Maintainer: pd1loi1
+License: GPL-3.0-only
+Architecture: all
+OE: enigma2-plugin-skins-pd1loi-hd-night
+Source: enigma2-plugin-skins-pd1loi-hd-night.bb
+Filename: enigma2-plugin-skins-pd1loi-hd-night_2.6.1+git626+e2410ce0+e2410ce775-r0_all.ipk
+Size: 5192004
+MD5Sum: fe4a47458eca96f7bffa1c197613e154
+SHA256sum: 4e62fa7210c676fbbcc6a24f0cda0d05825d1e8fa1443a6b2cf1086a738b83c0
+
+Package: enigma2-plugin-skins-pli-hd-fullnight
+Version: 0.1+git109+99adc650+99adc658e4-r0
+Description: enigma2-plugin-skins-pli-hd-fullnight version 0.1+git-r0
+ PLi HD FullNight skin
+Section: base
+Priority: optional
+Maintainer: littlesat
+License: LicenseRef-Proprietary
+Architecture: all
+OE: enigma2-plugin-skins-pli-hd-fullnight
+Source: enigma2-plugin-skins-pli-hd-fullnight.bb
+Filename: enigma2-plugin-skins-pli-hd-fullnight_0.1+git109+99adc650+99adc658e4-r0_all.ipk
+Size: 145950
+MD5Sum: ff38c57b333796dc66cf96422ed7627a
+SHA256sum: d4a530932c4939f4e9b33e3a2fbf8cd56b1849ff204f3b82436126857d6ce0aa
+
+Package: enigma2-plugin-skins-premium-fhd-blue
+Version: 2.5
+Section: base
+Priority: required
+Architecture: all
+Maintainer: mnasr
+Description: enigma2-plugin-skins-premium-fhd-blue
+Source: enigma2-plugin-skins-premium-fhd-blue.bb
+Homepage: 
+OE: enigma2-plugin-skins-premium-fhd-blue
+License: GPLv2+
+Filename: enigma2-plugin-skins-premium-fhd-blue_2.5_all.ipk
+Size: 14474794
+MD5Sum: 9f2e990fe325d7d7315ccc04b63f0f02
+SHA256sum: 4e15b15c7208f9400ab56bbee7c459ccbc43116edb5f6948a8873cfd2f2733e2
+
+Package: enigma2-plugin-softcams-ncam
+Version: 1.30+git10899+b9882800+b9882801f7-r1
+Description: NCam 1.30+git10899+b9882800+b9882801f7 (IPv6/IPv4 Dual-Stack support)
+ NCam Open Source Softcam
+ - latest git revision
+ - IPv6 support
+ This version can connect to servers using IPv6 and/or IPv4.
+Section: base
+Priority: optional
+Maintainer: Raed - fairbird
+License: GPL-3.0-only
+Architecture: aarch64
+OE: enigma2-plugin-softcams-ncam
+Homepage: https://www.openbh.net
+Depends: libc6 (>= 2.43+git0+e9517114ac), libcrypto4 (>= 4.0.0), libdvbcsa1 (>= 1.1.0+git64+b84e7900+b84e790a94), libssl4 (>= 4.0.0), libusb1, softcam-support
+Provides: ncam
+Replaces: ncam-ipv4
+Conflicts: ncam-ipv4
+Source: enigma2-plugin-softcams-ncam.bb
+Filename: enigma2-plugin-softcams-ncam_1.30+git10899+b9882800+b9882801f7-r1_aarch64.ipk
+Size: 899938
+MD5Sum: f4664a88f4d15523c1d610a089c9c5d4
+SHA256sum: 674b7be1c2e726585cfe7e4c86b64b013a82faed4de5102d6cfd76dd227f49de
+
+Package: enigma2-plugin-softcams-oscam-emu
+Version: 11966-git11077+ad7588c0+ad7588c6dd-r3
+Description: OSCam-emu 11966-git11077+ad7588c0+ad7588c6dd (IPv6/IPv4 Dual-Stack support)
+ OSCam Open Source Softcam
+ - with emu support
+ - IPv6 support
+ This version can connect to servers using IPv6 and/or IPv4.
+Section: base
+Priority: optional
+Maintainer: oscam-emu
+License: GPL-3.0-only
+Architecture: aarch64
+OE: enigma2-plugin-softcams-oscam-emu
+Homepage: https://www.openbh.net
+Depends: libc6 (>= 2.43+git0+e9517114ac), libcrypto4 (>= 4.0.0), libdvbcsa1 (>= 1.1.0+git64+b84e7900+b84e790a94), libssl4 (>= 4.0.0), libusb-1.0-0 (>= 1.0.29), softcam-support
+Provides: enigma2-plugin-softcams-oscam-openvix-emu, oscam-emu
+Replaces: enigma2-plugin-softcams-oscam-openvix-emu, oscam-emu-ipv4
+Conflicts: enigma2-plugin-softcams-oscam-openvix-emu, oscam-emu-ipv4
+Source: enigma2-plugin-softcams-oscam-emu.bb
+Filename: enigma2-plugin-softcams-oscam-emu_11966-git11077+ad7588c0+ad7588c6dd-r3_aarch64.ipk
+Size: 873728
+MD5Sum: 1322a5c760de41621fd313afb4bf4aa7
+SHA256sum: f70a9b75b825cfcf977413239939350784290c48e9f7d68ff87c86e36444c793
+
+Package: enigma2-plugin-systemplugins-xmlupdate
+Version: 6.8
+Section: misc
+Priority: optional
+Architecture: all
+Maintainer: oe-alliance team
+Description: systemplugins-xmlupdate
+Source: 
+Filename: enigma2-plugin-systemplugins-xmlupdate_6.8_all.ipk
+Size: 17246
+MD5Sum: 68e07a68ee7e40af7505ac0d435f69ce
+SHA256sum: 8beaa66427845a4b081dc0b0c3c74e9e74fe80bf76336d9a4e60b80a11433f87
+
+Package: enigma2-tools-weatherinfo
+Version: 1.0+git93+d7383200+d7383204f0-r0
+Description: get weather forecasts from MSN-Weather and/or OpenWeatherMap (OWM)
+ get weather forecasts from MSN-Weather and/or OpenWeatherMap (OWM).
+Section: base
+Priority: required
+Maintainer: Mr.Servo and jbleyel
+License: GPL-2.0-or-later
+Architecture: aarch64
+OE: enigma2-tools-weatherinfo
+Homepage: https://www.openbh.net
+Source: enigma2-tools-weatherinfo.bb
+Filename: enigma2-tools-weatherinfo_1.0+git93+d7383200+d7383204f0-r0_aarch64.ipk
+Size: 33324
+MD5Sum: d202c61a1ca6ec40b049098682cae8f2
+SHA256sum: 162329912eb5f1ec2cca6541160608b82c5034c647ae9fb34d165445c6e8708c
+
+Package: python3-sqlite3
+Version: 3.14.9-r0
+Description: Python Sqlite3 database support
+ Python is a programming language that lets you work more quickly and
+ integrate your systems more effectively.
+Section: devel/python
+Priority: optional
+Maintainer: openATV
+License: PSF-2.0
+Architecture: aarch64
+OE: python3
+Homepage: http://www.python.org
+Depends: libc6 (>= 2.44+git0+34106fee69), libsqlite3-0 (>= 3.54.1), python3-core, python3-datetime
+Source: python3_3.14.7.bb
+Filename: python3-sqlite3_3.14.9-r0_aarch64.ipk
+Size: 52766
+MD5Sum: 691b60680c930e767f729ca7f454a43e
+SHA256sum: 62fe98856ce7ff030153dc638ab0abbd93c44d56d89c589e772af9cad8d60ab3
+
