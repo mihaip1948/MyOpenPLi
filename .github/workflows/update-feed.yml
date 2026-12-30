@@ -1,0 +1,50 @@
+name: Update Enigma2 Feed
+
+on:
+  push:
+    paths:
+      - './*.ipk'
+  workflow_dispatch:
+
+jobs:
+  build-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Packages and Packages.gz
+        working-directory: .
+        run: |
+          rm -f Packages Packages.gz
+          for pkg in *.ipk; do
+            [ -e "$pkg" ] || continue
+            echo "Procesez $pkg..."
+            
+            # Extrage control.tar.gz sau control.tar.xz din .ipk
+            ar p "$pkg" control.tar.gz 2>/dev/null | tar -xzO ./control >> Packages 2>/dev/null || \
+            ar p "$pkg" control.tar.xz 2>/dev/null | tar -xJO ./control >> Packages 2>/dev/null || \
+            ar p "$pkg" control.tar.gz 2>/dev/null | tar -xzO control >> Packages 2>/dev/null || \
+            ar p "$pkg" control.tar.xz 2>/dev/null | tar -xJO control >> Packages 2>/dev/null
+            
+            # Calculeaza dimensiunea si hash-urile cerute de opkg
+            SIZE=$(stat -c%s "$pkg")
+            MD5=$(md5sum "$pkg" | awk '{print $1}')
+            SHA256=$(sha256sum "$pkg" | awk '{print $1}')
+            
+            echo "Filename: $pkg" >> Packages
+            echo "Size: $SIZE" >> Packages
+            echo "MD5Sum: $MD5" >> Packages
+            echo "SHA256sum: $SHA256" >> Packages
+            echo "" >> Packages
+          done
+          
+          # Creeaza arhiva Packages.gz (pastrand si fisierul Packages necompresat)
+          gzip -k -f Packages
+
+      - name: Commit and push updated feed
+        run: |
+          git config --local user.email "github-actions[bot]@github.com"
+          git config --local user.name "github-actions[bot]"
+          git add ./Packages ./Packages.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update Packages.gz" && git push)
