@@ -79,6 +79,23 @@ Size: 168666
 MD5Sum: 6c6ace8888f5e7161725b98f894cc539
 SHA256sum: 0332bbeb14cc3c2f3305cc4ed201ab1c3ded7cc0dcacb204743bc0a936d7e7b5
 
+Package: enigma2-plugin-extensions-radioteca
+Version: 2.4
+Description: Radioteca - oltre 50.000 radio dal mondo con copertine e notizie sul brano in onda
+ Ricerca per nome, genere e paese, preferiti da riordinare, radio fissate in Home, radio aggiunte da
+ indirizzo web, schermata "In onda" a tutto schermo con spettro animato (anche come salvaschermo).
+Section: multimedia
+Priority: optional
+Maintainer: Radioteca
+License: GPLv2 (codice) / SIL OFL 1.1 (carattere Poppins)
+Architecture: all
+Homepage: https://www.radio-browser.info
+Source: locale
+Filename: enigma2-plugin-extensions-radioteca_2.4_all.ipk
+Size: 2321482
+MD5Sum: d8ebb97707dc73c1b2278f9431aeab28
+SHA256sum: da76ad26d641276341a8901574086ba6ed24639206e5a94d26c09a21d2166534
+
 Package: enigma2-plugin-extensions-tivimatee2
 Version: 1.0.33-r142
 Section: extra
@@ -325,6 +342,30 @@ Size: 873728
 MD5Sum: 1322a5c760de41621fd313afb4bf4aa7
 SHA256sum: f70a9b75b825cfcf977413239939350784290c48e9f7d68ff87c86e36444c793
 
+Package: enigma2-plugin-softcams-oscam-master
+Version: 11975-git10894+7476c320+7476c32788-r4
+Description: OSCam-master 11975-git10894+7476c320+7476c32788 (IPv6/IPv4 Dual-Stack support)
+ OSCam Open Source Softcam
+ - latest master
+ - IPv6 support
+ This version can connect to servers using IPv6 and/or IPv4.
+Section: base
+Priority: optional
+Maintainer: openATV
+License: GPL-3.0-only
+Architecture: aarch64
+OE: enigma2-plugin-softcams-oscam-master
+Homepage: https://www.opena.tv
+Depends: libdvbcsa, libusb1, pcsc-lite, pcsc-tools
+Provides: oscam-master
+Replaces: oscam-master-ipv4only
+Conflicts: oscam-master-ipv4only
+Source: enigma2-plugin-softcams-oscam-master.bb
+Filename: enigma2-plugin-softcams-oscam-master_11975-git10894+7476c320+7476c32788-r4_aarch64.ipk
+Size: 611768
+MD5Sum: 7d310d51c60cb40ad08f65dcd0212eda
+SHA256sum: 1c585b2f952842aa62582280dda967f8388bac7d0c992f064b10b51e73e6b547
+
 Package: enigma2-plugin-systemplugins-xmlupdate
 Version: 6.8
 Section: misc
@@ -354,6 +395,26 @@ Filename: enigma2-tools-weatherinfo_1.0+git93+d7383200+d7383204f0-r0_aarch64.ipk
 Size: 33324
 MD5Sum: d202c61a1ca6ec40b049098682cae8f2
 SHA256sum: 162329912eb5f1ec2cca6541160608b82c5034c647ae9fb34d165445c6e8708c
+
+Package: libdvbcsa1
+Version: 1.2.0+git77+6c459850+6c459854e7-r0.2
+Description: Open implementation of the DVB Common Scrambling Algorithm, encrypt and decrypt 
+ Open implementation of the DVB Common Scrambling Algorithm, encrypt and
+ decrypt .
+Section: libs/multimedia
+Priority: optional
+Maintainer: openATV
+License: GPL-2.0-or-later
+Architecture: aarch64
+OE: libdvbcsa
+Homepage: https://www.opena.tv
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Provides: libdvbcsa
+Source: libdvbcsa_git.bb
+Filename: libdvbcsa1_1.2.0+git77+6c459850+6c459854e7-r0.2_aarch64.ipk
+Size: 28846
+MD5Sum: 1c2c7c6026ea6f6c4d0e513fe75535c2
+SHA256sum: b6d5f023a9cf459e7ad56d50e5874f0dad434800e11a5f712d4f3c1de6370b55
 
 Package: python3-sqlite3
 Version: 3.14.9-r0
